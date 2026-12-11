@@ -1,8 +1,4 @@
 ## Exp 8: Reproducing an Image Using Prompts for Image Generation
-
-# Date :
-# Reg. No. 
-
 ## Aim:
 To demonstrate the ability of text-to-image generation tools to reproduce an existing image by crafting precise prompts. The goal is to identify key elements within the image and use these details to generate an image as close as possible to the original.
 
@@ -68,16 +64,15 @@ Image 2: Sports Bike
 7. Generate the images and compare them with the reference images.
 8. Record the observations and evaluate the results.
 ### 4.Tabular Column
-Feature                 Dress Image                  Bike Image
----------------------------------------------------------------------------
-Objects/Subjects        Designer gown                Sports motorcycle
-Colours                 Burgundy and maroon          Black with red accents
-Textures                Smooth, flowing fabric       Glossy metal and matte finish
-Lighting                Soft indoor lighting         Natural sunset lighting
-Background              Indoor setting with plant    Outdoor road with sunset sky
-Composition             Centred, full-length view    Angled front view
-Style                   Realistic fashion            Realistic automotive
-                        photography                  photography
+| Feature | Dress Image | Bike Image |
+|---|---|---|
+| Objects/Subjects | Designer gown | Sports motorcycle |
+| Colours | Burgundy and maroon | Black with red accents |
+| Textures | Smooth, flowing fabric | Glossy metal and matte finish |
+| Lighting | Soft indoor lighting | Natural sunset lighting |
+| Background | Indoor setting with plant | Outdoor road with sunset sky |
+| Composition | Centred, full-length view | Angled front view |
+| Style | Realistic fashion photography | Realistic automotive photography |
 ### 5. Prompt generation
 Image 1 – Dress
 A. Basic prompt
@@ -116,15 +111,14 @@ Bike:
 - Sunset lighting improves the overall appearance.
 - Minor differences may occur in wheel details and body proportions.
 ### 8. Evaluation table
-Criteria                Dress (Score / 5)    Bike (Score / 5)
-------------------------------------------------------------
-Subject Accuracy        5                    5
-Colour Matching         5                    5
-Texture and Details     4                    5
-Lighting                4                    5
-Background Similarity   4                    4
-------------------------------------------------------------
-Overall Score           4.4 / 5              4.8 / 5
+| Criteria | Dress (Score / 5) | Bike (Score / 5) |
+|---|---:|---:|
+| Subject Accuracy | 5 | 5 |
+| Colour Matching | 5 | 5 |
+| Texture and Details | 4 | 5 |
+| Lighting | 4 | 5 |
+| Background Similarity | 4 | 4 |
+| **Overall Score** | **4.4 / 5** | **4.8 / 5** |
 ## Conclusion:
 By using detailed and well-crafted prompts, text-to-image generation models can be effective in reproducing an image closely. The quality of the generated image depends on how accurately the prompt describes the image's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate images that closely match real-world visuals, which is useful for creative and practical applications.
 

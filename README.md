@@ -47,9 +47,85 @@ To demonstrate the ability of text-to-image generation tools to reproduce an exi
 2.	The Final Generated Image: The image created using your refined prompt.
 3.	Prompts Used: The text prompts created during the experiment.
 4.	Comparison Report: A report highlighting the differences and similarities between the original and generated images, along with any adjustments made to the prompt.
+### 1. Explanation
+Image generation using prompt engineering is the process of creating images from text descriptions with the help of Artificial Intelligence. A prompt is an instruction given to an AI model describing the image we want to generate.
 
+A simple prompt produces a general image, whereas a detailed prompt containing information about colours, textures, lighting, background and artistic style can produce a more accurate result.
+
+In this experiment, two reference images are selected: a designer dress and a sports bike. Basic and refined prompts are created for both images, and the generated results are evaluated.
+### 2. Reference images selected
+Image 1: Designer Dress
+<img width="583" height="583" alt="image" src="https://github.com/user-attachments/assets/c98a0464-d4bb-4f03-a916-493f88ffb049" />
+Image 2: Sports Bike
+<img width="735" height="733" alt="image" src="https://github.com/user-attachments/assets/8a3a211b-40a4-45b9-a3ed-e4bccbf7d64e" />
+### 3. Procedure
+1. Select two reference images (dress and bike).
+2. Observe the objects, colours, textures, lighting and background.
+3. Analyse the composition and artistic style of each image.
+4. Write a simple basic prompt for each reference image.
+5. Refine the prompts by including additional visual details.
+6. Enter the refined prompts into an AI image-generation tool.
+7. Generate the images and compare them with the reference images.
+8. Record the observations and evaluate the results.
+### 4.Tabular Column
+Feature                 Dress Image                  Bike Image
+---------------------------------------------------------------------------
+Objects/Subjects        Designer gown                Sports motorcycle
+Colours                 Burgundy and maroon          Black with red accents
+Textures                Smooth, flowing fabric       Glossy metal and matte finish
+Lighting                Soft indoor lighting         Natural sunset lighting
+Background              Indoor setting with plant    Outdoor road with sunset sky
+Composition             Centred, full-length view    Angled front view
+Style                   Realistic fashion            Realistic automotive
+                        photography                  photography
+### 5. Prompt generation
+Image 1 – Dress
+A. Basic prompt
+Prompt:
+
+"A beautiful burgundy designer gown."
+<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/44d2990a-7d36-43a2-a48c-a974e33f662f" />
+B. Detailed prompt
+Prompt:
+
+"Generate a realistic image of an elegant burgundy off-shoulder ball gown with a fitted bodice, layered ruffles, flowing fabric and an attractive A-line silhouette. Use soft indoor lighting, a minimal indoor background with a decorative plant, and high-quality fashion photography."
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/a296bf85-a1d6-473e-b30d-603e86006701" />
+Image 2 – Bike
+A. Basic prompt
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/42625838-7f79-41ae-bd68-a6be4ffe9438" />
+B. Detailed prompt
+Prompt:
+
+"Generate a realistic image of a modern black sports motorcycle with bold red accents, sharp aerodynamic body design, LED headlights, alloy wheels and detailed mechanical components. Place the motorcycle on an outdoor road during sunset, with dramatic orange and purple lighting and a cinematic automotive photography style."
+<img width="1344" height="768" alt="image" src="https://github.com/user-attachments/assets/ae598ef6-40f5-4b53-96dd-01a85ec7435c" />
+### 6. AI-generated image comparison
+The following comparison illustrates how adding more descriptive details improves the generated output
+Dress – Refined output
+<img width="1179" height="1155" alt="image" src="https://github.com/user-attachments/assets/098951bc-7105-4b75-a200-c3c876ae005a" />
+Bike – Refined output
+<img width="3186" height="4096" alt="image" src="https://github.com/user-attachments/assets/8d821d68-d010-4a04-9102-467c4e57df40" />
+### 7. Comparison report
+Dress:
+- The generated image successfully captures the burgundy colour.
+- The layered fabric and flowing gown design are reproduced.
+- The detailed prompt produces a more attractive and realistic appearance.
+- Minor differences may occur in the fabric folds and background.
+Bike:
+- The generated image captures the black-and-red colour combination.
+- The aerodynamic body and LED headlights are clearly represented.
+- Sunset lighting improves the overall appearance.
+- Minor differences may occur in wheel details and body proportions.
+### 8. Evaluation table
+Criteria                Dress (Score / 5)    Bike (Score / 5)
+------------------------------------------------------------
+Subject Accuracy        5                    5
+Colour Matching         5                    5
+Texture and Details     4                    5
+Lighting                4                    5
+Background Similarity   4                    4
+------------------------------------------------------------
+Overall Score           4.4 / 5              4.8 / 5
 ## Conclusion:
 By using detailed and well-crafted prompts, text-to-image generation models can be effective in reproducing an image closely. The quality of the generated image depends on how accurately the prompt describes the image's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate images that closely match real-world visuals, which is useful for creative and practical applications.
 
 
-## IMAGES: (CHOOSE ANY TWO BELOW AND REPRODUCE)
